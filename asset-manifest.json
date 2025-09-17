@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/armenian-space-web/static/css/main.052162ae.css",
+    "main.js": "/armenian-space-web/static/js/main.908f3644.js",
+    "static/media/imagenote.png": "/armenian-space-web/static/media/imagenote.309537bfd51034a08ac9.png",
+    "static/media/nkar1.png": "/armenian-space-web/static/media/nkar1.cc424fa70c137e0a6d8d.png",
+    "static/media/misin.png": "/armenian-space-web/static/media/misin.012e94fff56cedca34c5.png",
+    "index.html": "/armenian-space-web/index.html",
+    "main.052162ae.css.map": "/armenian-space-web/static/css/main.052162ae.css.map",
+    "main.908f3644.js.map": "/armenian-space-web/static/js/main.908f3644.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.052162ae.css",
+    "static/js/main.908f3644.js"
+  ]
+}
