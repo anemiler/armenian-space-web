@@ -1,0 +1,228 @@
+/* Общие стили */
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #f9fafb;
+
+  color: #1e1e2e;
+  min-height: 100vh;
+}
+
+.section .container {
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+/* Отступы секций */
+.section {
+  text-wrap: none;
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+/* Сетка для hero и миссии */
+.grid-2-cols-lg {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .grid-2-cols-lg {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Заголовки */
+.h1-large {
+  font-family: var(--font-editorial);
+  font-size: 2.25rem;
+  /* 36px */
+  line-height: 1.2;
+  color: #1e1e2e;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 1024px) {
+  .h1-large {
+    font-size: 3rem;
+    /* 48px */
+  }
+}
+
+.h2 {
+  font-family: var(--font-editorial);
+  font-size: 1.875rem;
+  /* 30px */
+  color: #1e1e2e;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+/* Текст */
+.text-gray-600 {
+  font-size: 18px;
+  color: #4b5563;
+}
+
+.prose-lg p {
+  font-size: 20px;
+  /* 18px */
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.text-xl {
+  font-size: 1.25rem;
+  /* 20px */
+}
+
+.leading-relaxed {
+  line-height: 1.7;
+}
+
+.text-lg {
+  font-size: 22px;
+  /* 18px */
+}
+
+.text-center {
+  text-align: center;
+}
+
+.max-w-none {
+  max-width: none;
+}
+
+.max-w-2xl {
+  max-width: 672px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.max-w-3xl {
+  max-width: 768px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Карточки */
+.card {
+
+  background-color: rgba(255 255 255 / 0.8);
+  backdrop-filter: blur(8px);
+  border-radius: 1rem;
+  /* 16px */
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  border: none;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-content {
+  padding: 32px;
+
+}
+
+
+
+/* Карточки в сетке */
+.grid-3-cols-md {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+@media (min-width: 768px) {
+  .grid-3-cols-md {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.grid-4-cols-lg {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .grid-4-cols-lg {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-4-cols-lg {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Иконки внутри карточек */
+.icon-circle {
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(90deg, #8b7dd9, #3b82f6);
+  border-radius: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 24px auto;
+  color: white;
+}
+
+.icon-large {
+  width: 32px;
+  height: 32px;
+}
+
+/* Цвета текста и кнопок */
+.text-violet-600 {
+  color: #7c3aed;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.text-4xl {
+  font-size: 2.25rem;
+  font-weight: 600;
+  color: #7c3aed;
+  margin-bottom: 8px;
+}
+
+/* Раздел статистики */
+.stats-text-number {
+  font-family: var(--font-editorial);
+  font-weight: 600;
+  font-size: 2.25rem;
+  color: #7c3aed;
+  margin-bottom: 8px;
+}
+
+/* Блок с градиентом для последнего сектора */
+.gradient-bg {
+  background: linear-gradient(90deg, #8b7dd9, #3b82f6);
+  border-radius: 1.5rem;
+  padding: 32px;
+  color: white;
+  text-align: center;
+}
+
+.gradient-bg h3 {
+  font-family: var(--font-editorial);
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+.gradient-bg p {
+  font-size: 1.25rem;
+  opacity: 0.9;
+}

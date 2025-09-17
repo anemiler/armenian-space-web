@@ -1,0 +1,151 @@
+/* Базовые стили */
+body {
+  font-family: 'Inter', sans-serif;
+  /* background-color: #fafbff; */
+  color: #1e1e2e;
+  margin: 0;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  background-color: rgba(255, 255, 255, 0.9);
+
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(139, 125, 217, 0.3);
+  z-index: 50;
+}
+
+.header .container {
+
+  margin: 0 auto;
+  padding: 20px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(90deg, #8b7dd9, #3b82f6);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-icon {
+  width: 20px;
+  height: 20px;
+  color: white;
+}
+
+.site-title {
+  font-family: "Mozilla Text", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-size: 30px;
+  margin: 0;
+  color: #1e1e2e;
+}
+
+.site-tagline {
+  font-size: 16px;
+  color: #7c3aed;
+  margin: 0;
+}
+
+.nav {
+  display: none;
+  /* скрываем на мобильных, можно добавить медиа-запрос */
+  gap: 35px;
+}
+
+.nav-link {
+  margin-left: 2rem;
+  margin-top: 1rem;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 500;
+  white-space: nowrap;
+  color: #4b5563;
+  /* серый */
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #7c3aed;
+  /* фиолетовый */
+}
+
+.nav-link.active {
+  color: #7c3aed;
+  font-weight: 600;
+}
+
+.header__right {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+
+.btn-login {
+  border: 1px solid #c4b5fd;
+  background-color: transparent;
+  color: #7c3aed;
+  border-radius: 8px;       
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  text-transform: none;
+  text-decoration: none;
+  font-size: 2rem;
+  
+}
+
+.btn-login:hover {
+  background-color: #ede9fe;
+}
+
+.icon {
+  margin-right: 8px;       
+  width: 32px;             
+  height: 32px;
+}
+
+.btn-register,
+.btn-user{
+  background: linear-gradient(90deg, #8b7dd9, #3b82f6);
+  color: white;
+  border: none;
+  padding: 12px 28px;       
+  border-radius: 8px;      
+  cursor: pointer;
+  font-weight: 600;       
+  font-size: 22px;           
+  transition: background 0.2s ease;
+}
+.btn-user{
+  margin-left: 26px;
+}
+
+.btn-register:hover {
+  background: linear-gradient(90deg, #7c3aed, #2563eb);
+}
+
+/* Медиа-запрос для навигации */
+@media (min-width: 800px) {
+  .nav {
+    display: flex;
+  }
+}

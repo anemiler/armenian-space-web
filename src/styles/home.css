@@ -1,0 +1,233 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.min-height-screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 0 1.5rem;
+  background-color: #f9fafb;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.grid-two-columns,
+.grid-three-columns,
+.grid-four-columns {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .grid-two-columns {
+    flex-direction: row;
+  }
+}
+
+@media (min-width: 800px) {
+  .grid-three-columns {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+@media (min-width: 768px) {
+  .grid-four-columns {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 4rem 1rem;
+  width: 90%;
+}
+
+.hero-text {
+  width: 47%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.hero-image-card {
+  width: 40%;
+}
+
+.hero-title {
+  font-family: var(--font-editorial);
+  font-size: 2.75rem;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  color: #1f2937;
+}
+
+.hero-subtitle {
+  font-size: 1.375rem;
+  color: #4b5563;
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+}
+
+.btn-group {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  width: auto;
+  margin-right: 25rem;
+}
+
+.btn-gradient,
+.btn-outline,
+.btn-out {
+  flex: 1;
+  display: inline-flex;
+  padding: 1.25rem 2.5rem;
+  font-size: 1.25rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.btn-gradient {
+  background: linear-gradient(90deg, #7c3aed, #3b82f6);
+  color: white;
+  border: none;
+}
+
+.btn-gradient:hover {
+  background: linear-gradient(90deg, #6d28d9, #2563eb);
+}
+
+.btn-outline,
+.btn-out {
+  border: 2px solid #ddd6fe;
+  color: #7c3aed;
+  background: transparent;
+}
+
+.btn-outline:hover,
+.btn-out:hover {
+  background: #ede9fe;
+}
+.btn-out {
+  margin: 20px;
+}
+
+.viewbtn {
+  width: 45%;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  border-radius: 0.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  background: linear-gradient(90deg, #7c3aed, #3b82f6);
+  color: white;
+  border: none;
+}
+
+
+@media (max-width: 640px) {
+  .btn-group {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* ===== Cards ===== */
+.card-transparent {
+  background: rgba(255 255 255 / 0.9);
+  backdrop-filter: blur(12px);
+  border-radius: 1rem;
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  text-align: center;
+  margin: 1rem auto;
+}
+
+/* ===== Images ===== */
+.image-rounded {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 1rem;
+  margin: 0 auto;
+}
+
+/* ===== Section Titles ===== */
+.section-title,
+.section-subtitle {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ===== CTA Section ===== */
+.cta-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 5rem 1rem;
+  width: 100%;
+  background: linear-gradient(90deg, #ede9fe, #dbeafe);
+}
+
+/* ===== Job Details ===== */
+.job-details {
+  display: flex;
+  justify-content: space-between;
+  /* distributes items evenly */
+  align-items: center;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+  /* wrap on smaller screens */
+  gap: 1rem;
+}
+
+.job-detail-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  color: #4b5563;
+}
+
+.job-detail-item .icon-small {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #7c3aed;
+  /* icon color */
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .job-details {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

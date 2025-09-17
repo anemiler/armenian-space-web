@@ -1,33 +1,68 @@
-.App {
-  text-align: center;
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
+/* ===== Global Page Styles ===== */
+html, body {
+  width: 100%;
+  height: 100%;
+  background-color: #282c34;  /* ✅ Dark background for entire page */
+  color: #ffffff;             /* ✅ All text is white everywhere */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  line-height: 1.6;
+}
+
+/* ===== App Container ===== */
+.App {
+  text-align: center;
+  min-height: 100vh;          /* ✅ Make sure it fills the screen */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+/* ===== Logo ===== */
 .App-logo {
   height: 40vmin;
   pointer-events: none;
 }
 
+/* Animate logo only if user allows animations */
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
     animation: App-logo-spin infinite 20s linear;
   }
 }
 
+/* ===== Header ===== */
 .App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  width: 100%;
+  max-width: 1200px;
+  padding: 2rem;
   font-size: calc(10px + 2vmin);
-  color: white;
+  text-align: center;
+  box-sizing: border-box;
 }
 
+/* ===== Links ===== */
 .App-link {
-  color: #61dafb;
+  color: #61dafb;            /* ✅ Bright blue link */
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
 }
 
+.App-link:hover {
+  color: #21a1f1;            /* ✅ Slight hover effect */
+}
+
+/* ===== Logo Animation ===== */
 @keyframes App-logo-spin {
   from {
     transform: rotate(0deg);
